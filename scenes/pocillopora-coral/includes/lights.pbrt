@@ -1,0 +1,28 @@
+AttributeBegin
+    LightSource "infinite"
+        "rgb L" [ 1.0 1.0 1.0 ]
+        "float scale" [ 40.0 ]
+AttributeEnd
+
+AttributeBegin
+    LightSource "distant"
+        "spectrum L" ["stdillum-D65"]
+        "float scale" [1.0]
+        #"point3 from" [5.960464477539063e-08 42.7281379699707 -1.7881393432617188e-06]
+        #"point3 to" [-0.1014673188328743 41.73861312866211 -0.10269791632890701]
+        "point3 from" [0.0 1.0 -1.0]
+        "point3 to" [0.0 0.0 0.0]
+AttributeEnd
+
+# white_sky.png envmap is useless if set correctly the infinity light
+
+#AttributeBegin    
+#    Rotate -90 1 0 0
+#    LightSource "infinite"
+#        #"string filename" [ "../../assets/HDRIs/sky/qwantani_puresky_4k_equiarea/qwantani_puresky_1k_equiarea.png" ]
+#        "string filename" [ "../../assets/HDRIs/sky/white_sky/white_sky_1k.png" ]
+#        #"string filename" [ "/pbrt-v4-scenes-master/barcelona-pavilion/textures/sky.exr" ]
+#        "float scale" [ 1.0 ]
+#AttributeEnd
+
+

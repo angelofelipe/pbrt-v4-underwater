@@ -1,0 +1,12 @@
+MakeNamedMaterial "coral_gravel_4K.002"
+  "string type" [ "diffuse" ]
+  "texture reflectance" [ "coral_gravel_4K.001::pbrtv4NodeImageTexture2d::3" ]
+  "string normalmap" "../../assets/textures/ground/coral_gravel/coral_gravel_4k.blend/textures/coral_gravel_nor_gl_4k.exr"
+
+
+AttributeBegin
+    Transform [ 1.591391 0.000000 1.928075 0.000000 -1.928075 0.000000 1.591391 0.000000 -0.000000 -3.000000 0.000000 0.000000 0.000000 -0.500000 0.000000 1.000000 ]
+    NamedMaterial "coral_gravel_4K.002"
+    Shape "plymesh"
+        "string filename" [ "geometry/Plane-coral_gravel_4K.001-0.ply" ]
+AttributeEnd

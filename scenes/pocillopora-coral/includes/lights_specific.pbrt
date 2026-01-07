@@ -1,0 +1,42 @@
+#AttributeBegin
+    # We use (0, 0, 1) as the 'up' vector to stabilize the rotation.
+    #LookAt 1 1 1   0 0 0   0 1 0
+#    LookAt	3.9222006797790527 1.2636098861694336 4.553725242614746
+#	2.2919318675994873 1.129826307296753 2.788961887359619
+#	-0.08508702367544174 0.9910105466842651 -0.10323873907327652
+
+    # 2. THE LIGHT SOURCE
+#    LightSource "spot"
+        # COLOR & INTENSITY
+        #"spectrum I" [ 100 100 100 100 ] # High intensity needed due to distance falloff
+        #"rgb I" [ 100 100 100 ]
+#        "blackbody I" [ 6500 ]
+        
+        # CIRCLE SIZE
+#        "float coneangle" [ 10 ]      # The total width of the cone (degrees)
+#        "float conedeltaangle" [ 5 ] # The softness of the edge (degrees)
+#        "float scale" [ 200.0 ]
+#AttributeEnd
+
+#AttributeBegin
+#    Translate 1 1 1 
+#    LightSource "point"
+        # "spectrum I" [ 50 50 1000 50 ]
+        #"rgb I" [ 50 50 50 ] 
+        
+        # Option B: Blackbody (Kelvin Temperature)
+#        "blackbody I" [ 3500 ] # Warm tungsten color
+        
+        # Option C: File Texture (Projector effect for a point)
+        # "string mapname" "textures/projection.exr"
+#        "float scale" [ 10.0 ]
+#AttributeEnd
+
+# Soft Shadow "Point" Light (Actually an Area Light)
+#AttributeBegin
+    #Translate 1 1 -1
+#    Translate 1 1 1
+    #AreaLightSource "diffuse" "spectrum L" [ 50 50 50 ]
+#    AreaLightSource "diffuse" "rgb L" [ 50 50 50 ]
+#    Shape "sphere" "float radius" 0.1 # Larger radius = Softer shadows
+#AttributeEnd

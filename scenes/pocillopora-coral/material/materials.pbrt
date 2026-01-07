@@ -1,0 +1,198 @@
+MakeNamedMaterial "default"
+    "string type" [ "coateddiffuse" ]
+    "rgb reflectance" [ 0.5 0.5 0.5 ]
+    "float uroughness" [ 0.1 ]
+    "float vroughness" [ 0.1 ]
+    "float eta" [1.5]
+    "float thickness" [0.0]
+    "bool remaproughness" false
+Texture "coral_gravel_4K.001::pbrtv4NodeImageTexture2d::3" "spectrum" "imagemap"
+  "string filename" [ "../../assets/textures/ground/coral_gravel/coral_gravel_4k.blend/textures/coral_gravel_diff_4k.jpg" ]
+  "float scale" [ 1.0 ]
+  "string wrap" [ "repeat" ]
+  "string mapping" [ "uv" ]
+  "float uscale" [ 1.0 ]
+  "float vscale" [ 1.0 ]
+  "float udelta" [ 0.0 ]
+  "float vdelta" [ 0.0 ]
+  "bool invert" false
+  "string filter" "bilinear"
+  "string encoding" "sRGB"
+MakeNamedMaterial "coral_gravel_4K.001"
+  "string type" [ "diffuse" ]
+  "texture reflectance" [ "coral_gravel_4K.001::pbrtv4NodeImageTexture2d::3" ]
+  "string normalmap" "../../assets/textures/ground/coral_gravel/coral_gravel_4k.blend/textures/coral_gravel_nor_gl_4k.exr"
+Texture "rock_moss_set_02::pbrtv4NodeImageTexture2d::2" "spectrum" "imagemap"
+  "string filename" [ "../../assets/models/rock/rock_moss_set_02/rock_moss_set_02_4k.blend/textures/rock_moss_set_02_diff_4k.jpg" ]
+  "float scale" [ 1.0 ]
+  "string wrap" [ "repeat" ]
+  "string mapping" [ "uv" ]
+  "float uscale" [ 1.0 ]
+  "float vscale" [ 1.0 ]
+  "float udelta" [ 0.0 ]
+  "float vdelta" [ 0.0 ]
+  "bool invert" false
+  "string filter" "bilinear"
+  "string encoding" "sRGB"
+MakeNamedMaterial "rock_moss_set_02"
+  "string type" [ "diffuse" ]
+  "texture reflectance" [ "rock_moss_set_02::pbrtv4NodeImageTexture2d::2" ]
+  "string normalmap" "../../assets/models/rock/rock_moss_set_02/rock_moss_set_02_4k.blend/textures/rock_moss_set_02_nor_gl_4k.exr"
+Texture "Material_0.001::pbrtv4NodeImageTexture2d::0" "spectrum" "imagemap"
+  "string filename" [ "../../assets/models/coral_reef/pocillopora-meandrina/source/tex1.jpg" ]
+  "float scale" [ 1.0 ]
+  "string wrap" [ "repeat" ]
+  "string mapping" [ "uv" ]
+  "float uscale" [ 1 ]
+  "float vscale" [ 1 ]
+  "float udelta" [ 0 ]
+  "float vdelta" [ 0 ]
+  "bool invert" false
+  "string filter" "bilinear"
+  "string encoding" "sRGB"
+MakeNamedMaterial "Material_0.001"
+  "string type" [ "diffuse" ]
+  "texture reflectance" [ "Material_0.001::pbrtv4NodeImageTexture2d::0" ]
+Texture "Material_1.001::pbrtv4NodeImageTexture2d::0" "spectrum" "imagemap"
+  "string filename" [ "../../assets/models/coral_reef/pocillopora-meandrina/source/tex2.jpg" ]
+  "float scale" [ 1.0 ]
+  "string wrap" [ "repeat" ]
+  "string mapping" [ "uv" ]
+  "float uscale" [ 1 ]
+  "float vscale" [ 1 ]
+  "float udelta" [ 0 ]
+  "float vdelta" [ 0 ]
+  "bool invert" false
+  "string filter" "bilinear"
+  "string encoding" "sRGB"
+MakeNamedMaterial "Material_1.001"
+  "string type" [ "diffuse" ]
+  "texture reflectance" [ "Material_1.001::pbrtv4NodeImageTexture2d::0" ]
+MakeNamedMaterial "Material_2.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.5028828978538513 0.5028868913650513 0.5028865933418274 ]
+MakeNamedMaterial "SurfaceWater"
+  "string type" [ "thindielectric" ]
+  "float eta" [1.332900047302246]
+Texture "mt_EmperorAngelfish::pbrtv4NodeImageTexture2d::2" "spectrum" "imagemap"
+  "string filename" [ "../../assets/models/animals/emperor_angelfish/source/Emperor Angelfish A.png" ]
+  "float scale" [ 1.0 ]
+  "string wrap" [ "repeat" ]
+  "string mapping" [ "uv" ]
+  "float uscale" [ 1.0 ]
+  "float vscale" [ 1.0 ]
+  "float udelta" [ 0.0 ]
+  "float vdelta" [ 0.0 ]
+  "bool invert" false
+  "string filter" "bilinear"
+  "string encoding" "sRGB"
+MakeNamedMaterial "mt_EmperorAngelfish"
+  "string type" [ "coateddiffuse" ]
+  "texture reflectance" [ "mt_EmperorAngelfish::pbrtv4NodeImageTexture2d::2" ]
+  "rgb albedo" [ 0.0 0.0 0.0 ]
+  "float g" [ 0.0 ]
+  "float roughness" [ 0.05000000074505806 ]
+  "string normalmap" "../../assets/models/animals/emperor_angelfish/source/Emperor Angelfish N.png"
+  "float eta" [1.5]
+  "float thickness" [0.009999999776482582]
+  "bool remaproughness" false
+  "integer maxdepth" [10]
+  "integer nsamples" [1]
+Texture "ColorCheckerCubeMaterial::pbrtv4NodeImageTexture2d::2" "spectrum" "imagemap"
+  "string filename" [ "../../assets/models/animals/crab_japanese_freshwater/source/textures/Image_0_0.jpeg" ]
+  "float scale" [ 1.0 ]
+  "string wrap" [ "repeat" ]
+  "string mapping" [ "uv" ]
+  "float uscale" [ 1.0 ]
+  "float vscale" [ 1.0 ]
+  "float udelta" [ 0.0 ]
+  "float vdelta" [ 0.0 ]
+  "bool invert" false
+  "string filter" "bilinear"
+  "string encoding" "sRGB"
+MakeNamedMaterial "ColorCheckerCubeMaterial"
+  "string type" [ "diffuse" ]
+  "texture reflectance" [ "ColorCheckerCubeMaterial::pbrtv4NodeImageTexture2d::2" ]
+MakeNamedMaterial "CC_black_plastic.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.0 0.0 0.0 ]
+MakeNamedMaterial "CC_Dark_Skin_735244.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.17144012451171875 0.08437631279230118 0.05780544877052307 ]
+MakeNamedMaterial "CC_Light_Skin_c29682.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.5394762754440308 0.3049876391887665 0.22322805225849152 ]
+MakeNamedMaterial "CC_Blue_Sky_627a9d.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.12213770300149918 0.19461797177791595 0.33716368675231934 ]
+MakeNamedMaterial "CC_Foliage_576c43.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.09530679881572723 0.14996002614498138 0.05612853541970253 ]
+MakeNamedMaterial "CC_Blue_Flower_8580b1.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.23454882204532623 0.21586063504219055 0.43965718150138855 ]
+MakeNamedMaterial "CC_Bluish_Green_67bdaa.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.13563182950019836 0.5088818669319153 0.40197786688804626 ]
+MakeNamedMaterial "CC_Orange_d67e2c.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.6724395155906677 0.20863710343837738 0.025186920538544655 ]
+MakeNamedMaterial "CC_Purplish blue__505ba6.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.08021906018257141 0.10461649298667908 0.3813261091709137 ]
+MakeNamedMaterial "CC_Moderate_Red_c15a63.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.533273458480835 0.10224177688360214 0.124771848320961 ]
+MakeNamedMaterial "CC_Purple_5e3c6c.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.1119316816329956 0.04518622159957886 0.14995986223220825 ]
+MakeNamedMaterial "CC_Yellow green_9dbc40.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.33716124296188354 0.5028871297836304 0.05126958340406418 ]
+MakeNamedMaterial "CC_Orange yellow_e0a32e.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.7453999519348145 0.3662530779838562 0.027320977300405502 ]
+MakeNamedMaterial "CC_Blue383d96.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.03954577445983887 0.04666503891348839 0.304987370967865 ]
+MakeNamedMaterial "CC_Green_469449.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.06124535948038101 0.2961386740207672 0.06662603467702866 ]
+MakeNamedMaterial "CC_Red_af363c.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.4286881685256958 0.0368894562125206 0.04518624395132065 ]
+MakeNamedMaterial "CC_Yellow_e7c71f.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.7990980744361877 0.5711256861686707 0.01370222494006157 ]
+MakeNamedMaterial "CC_Magenta_bb5695.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.4969300627708435 0.09305894374847412 0.3005438446998596 ]
+MakeNamedMaterial "CC_Cyan_0885a1.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.0024277111515402794 0.23455075919628143 0.3564002215862274 ]
+MakeNamedMaterial "CC_White_f3f3f3.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.8962631225585938 0.8962702751159668 0.8962697386741638 ]
+MakeNamedMaterial "CC_Neutral_8_c8c8c8.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.5775763988494873 0.577580988407135 0.5775806307792664 ]
+MakeNamedMaterial "CC_Neutral 6.5_a0a0a0.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.35153016448020935 0.3515329658985138 0.3515327572822571 ]
+MakeNamedMaterial "CC_Neutral_5_7a7a7a.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.19461648166179657 0.19461803138256073 0.19461789727210999 ]
+MakeNamedMaterial "CC_Neutral 3.5_555555.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.09084107726812363 0.09084179252386093 0.09084174036979675 ]
+MakeNamedMaterial "CC_Black_343434.001"
+  "string type" [ "diffuse" ]
+  "rgb reflectance" [ 0.034339576959609985 0.034339845180511475 0.03433982655405998 ]
+MakeNamedMaterial "OceanCubeVolume.024"
+  "string type" [ "thindielectric" ]
+  "float eta" [1.0]
+MakeNamedMedium "OceanCubeVolume.024::pbrtv4Homogeneous::2"
+  "string type" [ "homogeneous" ]
+  "float scale" [1.0]
+  "float g" [0.0]
+  "string preset" "Pacific Ocean Surface Water"

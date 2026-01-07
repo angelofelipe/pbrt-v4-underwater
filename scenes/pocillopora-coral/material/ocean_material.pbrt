@@ -1,0 +1,7 @@
+# Deprecated material
+
+MakeNamedMaterial "OceanCubeVolumeMaterial"
+  "string type" [ "thindielectric" ]
+  "float eta" [1.0]
+  #"float eta" [1.3329]
+  # "I am utilizing an incorrect eta for an optimal comparison between volpath and underwatervolpath, relative to the model used in the latter's implementation."

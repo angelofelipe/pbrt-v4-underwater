@@ -1,0 +1,13 @@
+# The logic for using this has not been implemented.
+
+# Surface of the water
+
+AttributeBegin
+     # The last 4 values of the Transform are: X Y Z 1.0
+     # Modify the Y value to the same of the depth
+    Transform [ 3.182781 0.000000 3.856151 0.000000 3.856151 -0.000000 -3.182781 0.000000 -0.000000 5.000000 -0.000000 0.000000 -10.286490 3.839505 -12.573628 1.000000 ]
+    #NamedMaterial "SurfaceWater"
+    Material "watersurface"
+    Shape "plymesh"
+        "string filename" [ "geometry/PlaneOcenSurface.001-SurfaceWater-0.ply" ]
+AttributeEnd

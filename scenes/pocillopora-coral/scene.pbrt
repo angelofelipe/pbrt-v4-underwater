@@ -1,0 +1,81 @@
+#pbrt v4.0 Scene File
+#Exported by bpbrt Blender Exporter
+Scale -1 1 1 
+#avoid the 'flipped image' bug..
+
+LookAt	3.9222006797790527 1.2636098861694336 4.553725242614746
+	3.2919318675994873 1.129826307296753 3.788961887359619
+	-0.08508702367544174 0.9910105466842651 -0.10323873907327652
+	
+# Look back
+#LookAt	3.9222006797790527 1.2636098861694336 4.553725242614746
+#	4.9222006797790527 1.2636098861694336 5.553725242614746
+#	-0.08508702367544174 0.9910105466842651 -0.10323873907327652
+	
+Include "includes/medium_coefficients_for_underwater.pbrt"
+# Include "includes/medium_coefficients_for_PBRT-v4.pbrt"
+
+# Available Medium Jerlov Water Types (underwaterhomogeneous): IB, II, III, 1C, 3C, 5C.
+MediumInterface "" "II"
+
+Camera "perspective"
+    "float fov" [22.895194130645738]
+    
+ColorSpace "srgb"
+
+Film "rgb" # rgb, gbuffer
+    "integer yresolution" [ 1080 ] # 1080
+    "integer xresolution" [ 1920 ] # 1920
+        #"string sensor" "canon_eos_100d"
+    #"float iso" 150
+    #"float whitebalance" 6500
+    #"bool savefp16" true
+
+#Integrator "volpath"
+Integrator "underwater"
+    "integer maxdepth" [ 1 ] # 16
+    #"float volume-uniform-distance" [ 7.0 ]
+    #"integer volume-uniform-spp" [ 32 ] # [ 140 ]
+    #"integer volume-variable-spp" [ 16 ]
+    #"float caustics-time" [ 1.0 ]
+    
+Accelerator "bvh"
+    "integer maxnodeprims" [ 4 ]
+    "string splitmethod" "sah"
+    
+Sampler "halton"
+    "integer pixelsamples" [ 16 ] # 128
+    
+PixelFilter "box"
+    "float xradius" [ 0.5 ]
+    "float yradius" [ 0.5 ]
+    
+WorldBegin
+
+MediumInterface "" ""
+
+# Water Boundary to calculate the volume. 
+
+AttributeBegin
+    # The last 4 values of the Transform are: X Y Z 1.0
+    # Modify the Y value to the same of the depth
+    Transform [ 159.139099 0.000052 192.807541 0.000000 192.807541 0.000052 -159.139099 0.000000 0.000131 -449.589447 0.000013 0.000000 0.000000 
+
+    # Depth value in meters
+    # The value for depth to be zero is 1.2636092, 
+    # due to a discrepancy in the source between Blender and PBRT caused by the exporter.
+    # Add that value to the depth you want to set if you want to be precise.
+    4.2636092					0.000000 1.000000 ]
+
+    MediumInterface "II" ""
+    Material "waterboundary"
+    Shape "plymesh"
+        "string filename" [ "geometry/VolumeOcean-1.4m.001-OceanCubeVolume.024-0.ply" ]
+AttributeEnd
+
+Include "includes/lights.pbrt"
+Include "includes/lights_specific.pbrt" # Uncomment the desired lights.
+Include "material/materials.pbrt"
+Include "includes/geometry.pbrt"
+Include "includes/ground_large.pbrt"
+
